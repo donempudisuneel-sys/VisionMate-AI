@@ -1,0 +1,9 @@
+﻿pandas
+numpy
+openpyxl
+requests
+matplotlib
+seaborn
+python-docx
+pypdf
+scikit-learn
