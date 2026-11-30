@@ -1,3 +1,4 @@
+yolov8n[1].pt
 tornado
 streamlit
 av>=14.0.0,<20.0.0
