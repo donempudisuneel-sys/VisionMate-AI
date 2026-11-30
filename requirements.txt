@@ -1,4 +1,5 @@
-﻿pandas
+av==12.3.0
+pandas
 numpy
 openpyxl
 requests
