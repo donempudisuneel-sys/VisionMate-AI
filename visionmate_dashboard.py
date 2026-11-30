@@ -29,7 +29,7 @@ from streamlit_webrtc import (
 
 BASE_DIR = Path(__file__).resolve().parent
 LOG_FILE = BASE_DIR / "reports" / "live_detection_log.txt"
-MODEL_FILE = BASE_DIR / "yolov8n.pt"
+MODEL_FILE = BASE_DIR / "yolov8n[1].pt"
 
 HIGH_PRIORITY_OBJECTS = {
     "car", "truck", "bus", "motorcycle", "bicycle"
