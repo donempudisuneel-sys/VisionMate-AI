@@ -118,11 +118,13 @@ else:
         file_name="visionmate_detection_records.csv",
         mime="text/csv"
     )
-
-
-# ==================================================
-# FOOTER
-# ==================================================
+# -------------------- Footer --------------------
 
 st.markdown("---")
+
 st.caption(
+    "VisionMate AI | Educational prototype. "
+    "Object labels and image positions are approximate. "
+    "This prototype is not a certified navigation or "
+    "collision-avoidance system."
+)
