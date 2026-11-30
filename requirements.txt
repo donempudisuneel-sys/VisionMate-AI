@@ -15,3 +15,4 @@ seaborn
 python-docx
 pypdf
 scikit-learn
+deep-translator
