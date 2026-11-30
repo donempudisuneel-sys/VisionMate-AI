@@ -1,6 +1,11 @@
+streamlit
+av==12.3.0
+streamlit-webrtc==0.63.11
+ultralytics
+opencv-python-headless
+easyocr
 faster-whisper
 edge-tts
-av==12.3.0
 pandas
 numpy
 openpyxl
