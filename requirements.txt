@@ -1,3 +1,4 @@
+tornado
 streamlit
 av>=14.0.0,<20.0.0
 streamlit-webrtc==0.63.11
