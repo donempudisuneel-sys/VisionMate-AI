@@ -1,5 +1,5 @@
 streamlit
-av==12.3.0
+av>=14.0.0,<20.0.0
 streamlit-webrtc==0.63.11
 ultralytics
 opencv-python-headless
